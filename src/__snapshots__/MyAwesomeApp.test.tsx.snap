@@ -1,0 +1,89 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > should match snapshot - render 1`] = `
+<div
+  data-testid="div-app"
+>
+  <h1
+    data-testid="first-name-title"
+  >
+    Luis
+  </h1>
+  <h3>
+    Santiago
+  </h3>
+  <p>
+    Active User
+  </p>
+  <p
+    class="mi-clase-favorita"
+  >
+    The Legend of Zelda, Super Mario, Metroid
+  </p>
+  <p
+    style="background-color: lightgray; padding: 10px; border-radius: 5px;"
+  >
+    {"street":"123 Main St","city":"Somewhere","country":"USA"}
+  </p>
+</div>
+`;
+
+exports[`MyAwesomeApp > should match snapshot 1`] = `
+<div>
+  <div
+    data-testid="div-app"
+  >
+    <h1
+      data-testid="first-name-title"
+    >
+      Luis
+    </h1>
+    <h3>
+      Santiago
+    </h3>
+    <p>
+      Active User
+    </p>
+    <p
+      class="mi-clase-favorita"
+    >
+      The Legend of Zelda, Super Mario, Metroid
+    </p>
+    <p
+      style="background-color: lightgray; padding: 10px; border-radius: 5px;"
+    >
+      {"street":"123 Main St","city":"Somewhere","country":"USA"}
+    </p>
+  </div>
+</div>
+`;
+
+exports[`MyAwesomeApp > should match snapshot 2`] = `
+<div>
+  <div
+    data-testid="div-app"
+  >
+    <h1
+      data-testid="first-name-title"
+    >
+      Luis
+    </h1>
+    <h3>
+      Santiago
+    </h3>
+    <p>
+      Active User
+    </p>
+    <p
+      class="mi-clase-favorita"
+    >
+      The Legend of Zelda, Super Mario, Metroid
+    </p>
+    <p
+      style="background-color: lightgray; padding: 10px; border-radius: 5px;"
+    >
+      {"street":"123 Main St","city":"Somewhere","country":"USA"}
+    </p>
+  </div>
+</div>
+`;
